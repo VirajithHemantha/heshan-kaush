@@ -316,7 +316,7 @@ function CountdownTimer() {
   );
 }
 
-const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzFdxEZLM39Y3UTopgMdFN02BhrNLA1D0_ee1L5W4TtdMJTLB876DRs0Izo8Zuh97a--A/exec";
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzm4-ODtrByB9jORm2fhkbvFyYalS15AIm1-krHQ0R1y4tHmT6Ty4NxcTsRuzx_QQPp/exec";
 
 export default function WeddingInvitation() {
   const searchParams = new URLSearchParams(window.location.search);
